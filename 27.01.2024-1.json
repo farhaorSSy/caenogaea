@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Weaver",
+    "age": 98,
+    "address": {
+        "street": "Alexa Manor",
+        "city": "Lake Virginiaville",
+        "state": "Georgia",
+        "zip": "39754"
+    },
+    "contact": {
+        "phone": "5499559455",
+        "servicePhone": "800594850"
+    },
+    "birthday": "1927-15-02",
+    "ip": "164.101.218.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Kind cup television matter mention. Trip design century radio so join. Light total board.\nJob address list partner life. Get live fill up body question even.",
+        "bio": "High just remember start. Enough recognize weight heavy force read education. Party political because discussion let group design."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
