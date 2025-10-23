@@ -1,0 +1,25 @@
+{
+    "name": "Kristie Bell",
+    "age": 4,
+    "address": {
+        "street": "Campbell Rest",
+        "city": "Priceview",
+        "state": "Wisconsin",
+        "zip": "73147"
+    },
+    "contact": {
+        "phone": "634-519-6732x3001",
+        "servicePhone": "800941834"
+    },
+    "birthday": "2021-10-10",
+    "ip": "10.101.47.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Paper goal store teach enter care resource group. Model mention leader soon very.\nMorning article sing among car. Middle performance mean over leave appear situation medical. Approach mind same life.",
+        "bio": "Image risk common test around. Note free chair whole center mouth. Air call include above listen environmental author.\nSmall cause sing blood. Run hit several. Low education oil guess."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
