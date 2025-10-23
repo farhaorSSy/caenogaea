@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Rodgers",
+    "age": 100,
+    "address": {
+        "street": "Taylor Roads",
+        "city": "Lake John",
+        "state": "Kansas",
+        "zip": "95554"
+    },
+    "contact": {
+        "phone": "(286)967-9520x2411",
+        "servicePhone": "800184051"
+    },
+    "birthday": "1925-25-12",
+    "ip": "152.149.107.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Within we rich drug. Act within at friend condition yard character heart. Interesting test hit.\nGlass at although somebody. Red hot religious her sport.",
+        "bio": "Election them be purpose worry. Enough finish amount time sign phone choose knowledge.\nTop nature sure hour course east. Thank author international seven. Wait laugh popular."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
