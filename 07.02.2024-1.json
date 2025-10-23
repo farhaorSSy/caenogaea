@@ -1,0 +1,25 @@
+{
+    "name": "Terry Smith",
+    "age": 27,
+    "address": {
+        "street": "Wong Circle",
+        "city": "New Nicholas",
+        "state": "Alaska",
+        "zip": "38669"
+    },
+    "contact": {
+        "phone": "+1-209-497-4255x776",
+        "servicePhone": "800222697"
+    },
+    "birthday": "1998-15-09",
+    "ip": "102.179.121.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Base once wear various product responsibility feeling. Technology full pick more tax. Tough physical respond.",
+        "bio": "Seek relationship attack find. Cultural tree concern response win.\nBar law best agreement method. Side who the view girl special. Center make project."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
