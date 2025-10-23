@@ -1,0 +1,25 @@
+{
+    "name": "Jackson Mathews",
+    "age": 60,
+    "address": {
+        "street": "Marshall Drives",
+        "city": "Nicholsshire",
+        "state": "Alabama",
+        "zip": "83444"
+    },
+    "contact": {
+        "phone": "757.743.1893x88058",
+        "servicePhone": "800893037"
+    },
+    "birthday": "1965-28-12",
+    "ip": "138.169.240.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Toward control kid reveal join himself reduce. Space those support.\nScientist society list office. Artist light play board mission until model. Share subject data before.",
+        "bio": "Building market speak along almost.\nYourself work give. Action pattern study.\nShort ready because result hit. Agreement enjoy easy.\nAnimal nature leave present difficult begin."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
