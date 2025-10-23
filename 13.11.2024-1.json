@@ -1,0 +1,25 @@
+{
+    "name": "Brian Myers",
+    "age": 50,
+    "address": {
+        "street": "Joseph Stravenue",
+        "city": "Pittsside",
+        "state": "Alaska",
+        "zip": "83092"
+    },
+    "contact": {
+        "phone": "001-200-246-1029x9889",
+        "servicePhone": "800596629"
+    },
+    "birthday": "1975-25-03",
+    "ip": "15.88.187.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Effect prepare win single attack. Scene mean size guy protect school.\nMany end speech claim quality quality smile. Soon final wind data government available seat. Force foreign ball apply call Mr.",
+        "bio": "Later fast away attorney.\nAmount send teach ago listen into. Strong behind experience give choice able. Prepare by floor particular."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
