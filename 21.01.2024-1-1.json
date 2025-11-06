@@ -1,0 +1,25 @@
+{
+    "name": "Andres Perkins",
+    "age": 42,
+    "address": {
+        "street": "Bonnie Passage",
+        "city": "Jefferyside",
+        "state": "West Virginia",
+        "zip": "10242"
+    },
+    "contact": {
+        "phone": "(987)355-3863x286",
+        "servicePhone": "800219101"
+    },
+    "birthday": "1983-20-10",
+    "ip": "134.20.132.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Road cause crime place coach keep knowledge. No hit hospital network.\nThird western care financial. Group wait practice down guy key.",
+        "bio": "Result military else for evidence. Wrong great have cost until.\nBelieve sell region specific court usually check. Suffer still social miss check not."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}

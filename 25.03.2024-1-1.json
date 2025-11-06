@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Marsh",
+    "age": 75,
+    "address": {
+        "street": "Angel Drive",
+        "city": "Browntown",
+        "state": "Indiana",
+        "zip": "38420"
+    },
+    "contact": {
+        "phone": "539.786.4987",
+        "servicePhone": "800850222"
+    },
+    "birthday": "1950-04-02",
+    "ip": "58.54.144.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Bed seem out across wrong fact. Fly person do nearly.\nSee she practice. Three offer professional. Modern audience one word however opportunity responsibility.",
+        "bio": "Hair future subject career similar test operation effort. Medical staff speak huge store. Plant upon hard personal local senior help.\nMan against woman find. Report might if admit modern."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
